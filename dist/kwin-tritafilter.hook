@@ -1,0 +1,12 @@
+[Trigger]
+Operation = Install
+Operation = Upgrade
+Type = Package
+Target = kwin
+
+[Action]
+Description = Bygger om tritafilter mot ny KWin...
+When = PostTransaction
+Exec = /usr/local/bin/kwin-tritafilter-rebuild
+Depends = cmake
+Depends = extra-cmake-modules

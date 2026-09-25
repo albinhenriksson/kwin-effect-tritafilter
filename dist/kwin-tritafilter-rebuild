@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+# Bygger om och installerar tritafilter mot den KWin som är installerad nu.
+# Körs automatiskt av pacman-hooken efter varje kwin-uppgradering.
+set -euo pipefail
+
+SRC=/usr/local/src/kwin-effect-tritafilter
+BUILD=/var/tmp/kwin-tritafilter-build
+
+rm -rf "$BUILD"
+cmake -S "$SRC" -B "$BUILD" \
+      -DCMAKE_BUILD_TYPE=Release \
+      -DCMAKE_INSTALL_PREFIX=/usr >/dev/null
+cmake --build "$BUILD" -j"$(nproc)" >/dev/null
+cmake --install "$BUILD" >/dev/null
+
+echo "tritafilter byggd mot $(pacman -Q kwin). Aktiv efter nästa inloggning."

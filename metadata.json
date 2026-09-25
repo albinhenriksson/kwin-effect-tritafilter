@@ -1,0 +1,15 @@
+{
+    "KPlugin": {
+        "Authors": [
+            { "Name": "Albin Henriksson" }
+        ],
+        "Category": "Accessibility",
+        "Description": "Custom GLSL color filter loaded from ~/.config/kwin-tritafilter/tritafilter.frag, hot-reloaded on save",
+        "Description[sv]": "Eget GLSL-färgfilter från ~/.config/kwin-tritafilter/tritafilter.frag, laddas om vid sparning",
+        "EnabledByDefault": false,
+        "Id": "tritafilter",
+        "License": "GPL-2.0+",
+        "Name": "Tritafilter",
+        "Version": "1.0"
+    }
+}
