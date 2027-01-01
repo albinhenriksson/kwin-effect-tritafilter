@@ -11,7 +11,7 @@ Forked from KWin's built-in `colorblindnesscorrection` effect.
 ## Install (Arch / CachyOS)
 
 ```sh
-git clone git@github.com:<you>/kwin-effect-tritafilter.git ~/src/kwin-effect-tritafilter
+git clone https://github.com/albinhenriksson/kwin-effect-tritafilter.git ~/src/kwin-effect-tritafilter
 ~/src/kwin-effect-tritafilter/install.sh
 ```
 
@@ -33,7 +33,7 @@ Update: `git pull && ./install.sh`. Remove: `./uninstall.sh`.
 
 Edit `shaders/tritafilter.frag` (same file as `~/.config/kwin-tritafilter/tritafilter.frag`)
 and save — the screen updates immediately. If the shader fails to compile, the last
-working version stays active. Compile errors:
+working version stays active. Compile errors (the effect's own messages are in Swedish):
 
 ```sh
 journalctl --user -b -g 'tritafilter|shader'
